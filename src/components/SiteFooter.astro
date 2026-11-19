@@ -6,7 +6,6 @@ import Wordmark from './Wordmark.astro';
 const featured = ['ist-to-est', 'est-to-ist', 'utc-to-ist', 'ist-to-pst', 'pst-to-ist', 'est-to-pst', 'ist-to-uk', 'est-to-uk']
   .map((slug) => pairs.find((p) => p.slug === slug))
   .filter((p) => p !== undefined);
-const year = new Date().getUTCFullYear();
 ---
 
 <footer class="mt-24 border-t border-rule bg-paper-2">
@@ -52,6 +51,6 @@ const year = new Date().getUTCFullYear();
     </div>
   </div>
   <div class="border-t border-rule-2">
-    <p class="container-page py-6 text-sm text-muted">&copy; {year} timezoneprime.com</p>
+    <p class="container-page py-6 text-sm text-muted">Made with ❤️ by Codologies Pvt Ltd, in Bengaluru</p>
   </div>
 </footer>
