@@ -2,8 +2,6 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
-import sitemap from '@astrojs/sitemap';
-
 /**
  * With `trailingSlash: 'always'` the dev server answers `/faq` with Astro's built-in
  * 404 instead of redirecting, so add the slash before Astro sees the request.
@@ -54,5 +52,6 @@ export default defineConfig({
     plugins: [tailwindcss(), devTrailingSlashRedirect()],
   },
 
-  integrations: [sitemap({ filter: (page) => !page.includes('/embed/') })],
+  // Sitemap is served by src/pages/sitemap.xml.ts (one canonical sitemap, no duplicate index).
+  integrations: [],
 });

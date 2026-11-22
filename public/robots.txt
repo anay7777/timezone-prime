@@ -26,5 +26,4 @@ User-agent: cohere-ai
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://timezoneprime.com/sitemap-index.xml
 Sitemap: https://timezoneprime.com/sitemap.xml
