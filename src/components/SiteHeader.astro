@@ -10,7 +10,32 @@ const links = [
   { href: '/about/', label: 'About' },
   { href: '/contact/', label: 'Contact' },
 ];
+
+const promoLinks = [
+  { href: 'https://goldratetodayin.com', label: 'Gold Rate' },
+  { href: 'https://myweathertoday.com', label: 'Weather Today' },
+  { href: 'https://myipaddresss.com', label: 'IP Address' },
+  { href: 'https://freeexamtimer.com', label: 'Exam Timer' },
+];
 ---
+
+<div class="border-b border-rule bg-paper-2 py-1.5 text-xs">
+  <div class="container-page flex items-center justify-end gap-4 overflow-x-auto whitespace-nowrap scrollbar-none">
+    <span class="text-faint uppercase tracking-wider font-semibold mr-auto hidden sm:inline">Other Products:</span>
+    {
+      promoLinks.map((link) => (
+        <a 
+          href={link.href} 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="text-muted hover:text-ink transition-colors"
+        >
+          {link.label}
+        </a>
+      ))
+    }
+  </div>
+</div>
 
 <header class="sticky top-0 z-40 border-b border-rule bg-paper">
   <div class="container-page flex h-14 items-center justify-between gap-2 sm:gap-3">
