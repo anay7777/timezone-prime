@@ -120,6 +120,8 @@ const siteGraph = {
     {[siteGraph, ...jsonLd].map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
   </head>
   <body class="flex flex-col overflow-x-clip antialiased">
+    <!-- Cloudflare Email Obfuscation rewrites mailto links to /cdn-cgi/l/email-protection, which crawlers see as a 404. -->
+    <!--email_off-->
     <a
       href="#main"
       class="sr-only rounded-part bg-accent px-3 py-2 text-sm font-medium text-accent-ink focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50"
@@ -130,5 +132,6 @@ const siteGraph = {
       <slot />
     </main>
     <SiteFooter />
+    <!--email_on-->
   </body>
 </html>

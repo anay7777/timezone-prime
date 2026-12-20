@@ -15,3 +15,6 @@
 
 https://timezone-prime.pages.dev/*
   X-Robots-Tag: noindex
+
+https://:version.timezone-prime.pages.dev/*
+  X-Robots-Tag: noindex
